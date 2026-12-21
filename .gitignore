@@ -1,0 +1,10 @@
+﻿.venv/
+.venv-wsl/
+.vscode/
+__pycache__/
+*.pyc
+.agrifed_payload.json
+agrifed_datasets.zip
+ml_models/saved_models/*.pt
+ml_models/saved_models/*.pth
+ml_models/saved_models/*.pkl
